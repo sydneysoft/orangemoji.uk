@@ -44,3 +44,34 @@ Twenty-two icons were added for OrangeSoft's ERP modules (fleet, trips, HR, paym
 They follow the set's rules (72×72, orange `#E85D04` fills, `#1C1917` outlines, `#FFF6EE` highlights; line variants
 in `currentColor`) and are produced by `scripts/add-business-icons.py`, which also appends them to `orangemoji.json`.
 Not yet published to npm; publishing is the owner's decision.
+
+## Lesson-word icons (Dec 2026)
+
+Nineteen icons for the StoryLingo beginner lesson words, drawn to the same rules as the rest of the set
+(72×72 grid, round caps and joins, `#1C1917` outlines, fills from the set's existing palette; line variants
+in `currentColor`). File name → lesson word:
+
+| file | word | | file | word |
+| --- | --- | --- | --- | --- |
+| `hello.svg` | hello | | `room.svg` | room |
+| `goodbye.svg` | goodbye | | `phone.svg` | phone |
+| `please.svg` | please | | `dog.svg` | dog |
+| `man.svg` | man | | `cat.svg` | cat |
+| `woman.svg` | woman | | `train.svg` | train |
+| `boy.svg` | boy | | `street.svg` | street |
+| `girl.svg` | girl | | `arrow-left.svg` | left |
+| `water.svg` | water | | `ticket.svg` | ticket |
+| `bread.svg` | bread | | `bathroom.svg` | bathroom |
+| `apple.svg` | apple | | | |
+
+Each is in `icons/color/` and `icons/line/` and in `orangemoji.json`. `left` is drawn as an arrow and named
+`arrow-left.svg` to match the set's existing `arrow-right`.
+
+Scripts (standard library Python, no dependencies):
+
+```bash
+python3 scripts/add-learn-icons.py .    # regenerate the 19 icons, the catalogue and the site page
+python3 scripts/validate-icons.py .     # check files, catalogue, site page, palette and naming
+```
+
+Not yet published to npm; publishing is the owner's decision.
