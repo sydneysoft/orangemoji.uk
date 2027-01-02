@@ -1,0 +1,5 @@
+Comic characters, objects and backgrounds by OrangeSoft
+Copyright (c) 2026-2027 OrangeSoft Ltd. All rights reserved.
+
+The files in this folder are not part of the OrangeMoji icon set and are not
+covered by the licences named in the LICENSE.txt of this repository.

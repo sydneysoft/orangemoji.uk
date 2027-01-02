@@ -1,0 +1,388 @@
+{
+ "characters": [
+  {
+   "character": "no name yet",
+   "kind": "boy",
+   "pose": "explaining",
+   "file": "characters/boy-explaining.svg",
+   "viewBox": "0 0 830 1180",
+   "ready": false
+  },
+  {
+   "character": "no name yet",
+   "kind": "boy",
+   "pose": "grinning",
+   "file": "characters/boy-grinning.svg",
+   "viewBox": "0 0 830 1180",
+   "ready": false
+  },
+  {
+   "character": "no name yet",
+   "kind": "boy",
+   "pose": "telling",
+   "file": "characters/boy-telling.svg",
+   "viewBox": "0 0 830 1180",
+   "ready": false
+  },
+  {
+   "character": "no name yet",
+   "kind": "boy",
+   "pose": "worried",
+   "file": "characters/boy-worried.svg",
+   "viewBox": "0 0 830 1180",
+   "ready": false
+  },
+  {
+   "character": "Max",
+   "kind": "cat",
+   "pose": "caught",
+   "file": "characters/cat-caught.svg",
+   "viewBox": "60 24 560 620"
+  },
+  {
+   "character": "Max",
+   "kind": "cat",
+   "pose": "ear",
+   "file": "characters/cat-ear.svg",
+   "viewBox": "60 24 560 620"
+  },
+  {
+   "character": "Max",
+   "kind": "cat",
+   "pose": "fond",
+   "file": "characters/cat-fond.svg",
+   "viewBox": "60 24 560 620"
+  },
+  {
+   "character": "Max",
+   "kind": "cat",
+   "pose": "happy",
+   "file": "characters/cat-happy.svg",
+   "viewBox": "60 24 560 620"
+  },
+  {
+   "character": "Max",
+   "kind": "cat",
+   "pose": "hurt",
+   "file": "characters/cat-hurt.svg",
+   "viewBox": "60 24 560 620"
+  },
+  {
+   "character": "Max",
+   "kind": "cat",
+   "pose": "lying",
+   "file": "characters/cat-lying.svg",
+   "viewBox": "-40 24 700 620"
+  },
+  {
+   "character": "Max",
+   "kind": "cat",
+   "pose": "mischievous",
+   "file": "characters/cat-mischievous.svg",
+   "viewBox": "-40 24 700 620"
+  },
+  {
+   "character": "Max",
+   "kind": "cat",
+   "pose": "sad",
+   "file": "characters/cat-sad.svg",
+   "viewBox": "60 24 560 620"
+  },
+  {
+   "character": "Max",
+   "kind": "cat",
+   "pose": "teeth",
+   "file": "characters/cat-teeth.svg",
+   "viewBox": "60 24 560 620"
+  },
+  {
+   "character": "Max",
+   "kind": "cat",
+   "pose": "trick",
+   "file": "characters/cat-trick.svg",
+   "viewBox": "-20 24 680 620"
+  },
+  {
+   "character": "Max",
+   "kind": "cat",
+   "pose": "want",
+   "file": "characters/cat-want.svg",
+   "viewBox": "60 24 560 620"
+  },
+  {
+   "character": "Max",
+   "kind": "cat",
+   "pose": "wish",
+   "file": "characters/cat-wish.svg",
+   "viewBox": "60 24 560 620"
+  },
+  {
+   "character": "Doctor Angel",
+   "kind": "doctor",
+   "pose": "asking",
+   "file": "characters/doctor-asking.svg",
+   "viewBox": "30 0 1230 1260"
+  },
+  {
+   "character": "Doctor Angel",
+   "kind": "doctor",
+   "pose": "bandage",
+   "file": "characters/doctor-bandage.svg",
+   "viewBox": "30 0 1230 1260"
+  },
+  {
+   "character": "Doctor Angel",
+   "kind": "doctor",
+   "pose": "bending",
+   "file": "characters/doctor-bending.svg",
+   "viewBox": "30 0 1230 1260"
+  },
+  {
+   "character": "Doctor Angel",
+   "kind": "doctor",
+   "pose": "idea",
+   "file": "characters/doctor-idea.svg",
+   "viewBox": "30 0 1230 1260"
+  },
+  {
+   "character": "Doctor Angel",
+   "kind": "doctor",
+   "pose": "kind",
+   "file": "characters/doctor-kind.svg",
+   "viewBox": "30 0 1230 1260"
+  },
+  {
+   "character": "Doctor Angel",
+   "kind": "doctor",
+   "pose": "laughing",
+   "file": "characters/doctor-laughing.svg",
+   "viewBox": "30 0 1230 1260"
+  },
+  {
+   "character": "Doctor Angel",
+   "kind": "doctor",
+   "pose": "looking",
+   "file": "characters/doctor-looking.svg",
+   "viewBox": "30 0 1230 1260"
+  },
+  {
+   "character": "Doctor Angel",
+   "kind": "doctor",
+   "pose": "standing",
+   "file": "characters/doctor-standing.svg",
+   "viewBox": "30 0 1230 1260"
+  },
+  {
+   "character": "Doctor Angel",
+   "kind": "doctor",
+   "pose": "winding",
+   "file": "characters/doctor-winding.svg",
+   "viewBox": "30 0 1230 1260"
+  },
+  {
+   "character": "Anna",
+   "kind": "woman",
+   "pose": "comforting",
+   "file": "characters/lady-comforting.svg",
+   "viewBox": "-140 0 960 1380"
+  },
+  {
+   "character": "Anna",
+   "kind": "woman",
+   "pose": "hips",
+   "file": "characters/lady-hips.svg",
+   "viewBox": "-140 0 960 1380"
+  },
+  {
+   "character": "Anna",
+   "kind": "woman",
+   "pose": "holding",
+   "file": "characters/lady-holding.svg",
+   "viewBox": "-140 0 960 1380"
+  },
+  {
+   "character": "Anna",
+   "kind": "woman",
+   "pose": "offering",
+   "file": "characters/lady-offering.svg",
+   "viewBox": "-140 0 960 1380"
+  },
+  {
+   "character": "Anna",
+   "kind": "woman",
+   "pose": "petting",
+   "file": "characters/lady-petting.svg",
+   "viewBox": "-140 0 960 1380"
+  },
+  {
+   "character": "Anna",
+   "kind": "woman",
+   "pose": "presenting",
+   "file": "characters/lady-presenting.svg",
+   "viewBox": "-140 0 960 1380"
+  },
+  {
+   "character": "Anna",
+   "kind": "woman",
+   "pose": "smiling",
+   "file": "characters/lady-smiling.svg",
+   "viewBox": "-140 0 960 1380"
+  },
+  {
+   "character": "Anna",
+   "kind": "woman",
+   "pose": "stroking",
+   "file": "characters/lady-stroking.svg",
+   "viewBox": "-140 0 960 1380"
+  },
+  {
+   "character": "Anna",
+   "kind": "woman",
+   "pose": "worried",
+   "file": "characters/lady-worried.svg",
+   "viewBox": "-140 0 960 1380"
+  },
+  {
+   "character": "the storyteller",
+   "kind": "parrot",
+   "pose": "pointing",
+   "file": "characters/parrot-pointing.svg",
+   "viewBox": "-20 -44 640 560"
+  },
+  {
+   "character": "the storyteller",
+   "kind": "parrot",
+   "pose": "surprised",
+   "file": "characters/parrot-surprised.svg",
+   "viewBox": "-60 -44 620 560"
+  },
+  {
+   "character": "the storyteller",
+   "kind": "parrot",
+   "pose": "telling",
+   "file": "characters/parrot-telling.svg",
+   "viewBox": "-20 -44 590 560"
+  },
+  {
+   "character": "the storyteller",
+   "kind": "parrot",
+   "pose": "winking",
+   "file": "characters/parrot-winking.svg",
+   "viewBox": "-20 -44 640 560"
+  }
+ ],
+ "objects": [
+  {
+   "name": "bandage roll",
+   "file": "objects/bandage-roll.svg",
+   "viewBox": "0 0 290 210"
+  },
+  {
+   "name": "chair",
+   "file": "objects/chair.svg",
+   "viewBox": "0 0 280 450"
+  },
+  {
+   "name": "fish on plate",
+   "file": "objects/fish-on-plate.svg",
+   "viewBox": "0 -16 380 176"
+  },
+  {
+   "name": "fish",
+   "file": "objects/fish.svg",
+   "viewBox": "0 0 300 160"
+  },
+  {
+   "name": "kitchen shelf",
+   "file": "objects/kitchen-shelf.svg",
+   "viewBox": "0 0 320 290"
+  },
+  {
+   "name": "lamp",
+   "file": "objects/lamp.svg",
+   "viewBox": "0 0 220 210"
+  },
+  {
+   "name": "magnifier",
+   "file": "objects/magnifier.svg",
+   "viewBox": "0 0 280 284"
+  },
+  {
+   "name": "plate empty",
+   "file": "objects/plate-empty.svg",
+   "viewBox": "0 0 380 110"
+  },
+  {
+   "name": "plate half eaten",
+   "file": "objects/plate-half-eaten.svg",
+   "viewBox": "0 0 380 176"
+  },
+  {
+   "name": "plate",
+   "file": "objects/plate.svg",
+   "viewBox": "0 0 380 110"
+  },
+  {
+   "name": "shelf",
+   "file": "objects/shelf.svg",
+   "viewBox": "0 0 310 230"
+  },
+  {
+   "name": "table cloth short",
+   "file": "objects/table-cloth-short.svg",
+   "viewBox": "0 0 640 204"
+  },
+  {
+   "name": "table cloth",
+   "file": "objects/table-cloth.svg",
+   "viewBox": "0 0 1120 204"
+  },
+  {
+   "name": "table",
+   "file": "objects/table.svg",
+   "viewBox": "0 0 1120 460"
+  },
+  {
+   "name": "thought fish",
+   "file": "objects/thought-fish.svg",
+   "viewBox": "0 0 360 290"
+  },
+  {
+   "name": "thought jump",
+   "file": "objects/thought-jump.svg",
+   "viewBox": "30 0 360 290"
+  },
+  {
+   "name": "window curtains",
+   "file": "objects/window-curtains.svg",
+   "viewBox": "0 0 362 370"
+  },
+  {
+   "name": "window evening",
+   "file": "objects/window-evening.svg",
+   "viewBox": "0 0 362 370"
+  },
+  {
+   "name": "window",
+   "file": "objects/window.svg",
+   "viewBox": "0 0 362 370"
+  }
+ ],
+ "backgrounds": [
+  {
+   "name": "floor",
+   "file": "backgrounds/floor.svg",
+   "viewBox": "0 0 1200 220"
+  },
+  {
+   "name": "kitchen",
+   "file": "backgrounds/kitchen.svg",
+   "viewBox": "0 -600 1200 1128"
+  },
+  {
+   "name": "surgery",
+   "file": "backgrounds/surgery.svg",
+   "viewBox": "0 -600 1200 1128"
+  }
+ ]
+}

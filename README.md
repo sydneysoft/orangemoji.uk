@@ -75,3 +75,8 @@ python3 scripts/validate-icons.py .     # check files, catalogue, site page, pal
 ```
 
 Not yet published to npm; publishing is the owner's decision.
+
+## Comic characters (Jan 2027)
+
+`comics/` holds the characters, objects and backgrounds of the StoryLingo comics, to be used again in every new comic. They are not
+part of the icon set, its npm package or its licence; see `comics/README.md`.
