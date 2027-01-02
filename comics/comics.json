@@ -1,6 +1,118 @@
 {
  "characters": [
   {
+   "character": "Adam",
+   "kind": "boy",
+   "pose": "asking",
+   "file": "characters/adam-asking.svg",
+   "viewBox": "0 0 1100 1060"
+  },
+  {
+   "character": "Adam",
+   "kind": "boy",
+   "pose": "looking up",
+   "file": "characters/adam-looking-up.svg",
+   "viewBox": "0 0 1100 1060"
+  },
+  {
+   "character": "Adam",
+   "kind": "boy",
+   "pose": "sitting",
+   "file": "characters/adam-sitting.svg",
+   "viewBox": "0 0 1100 1060"
+  },
+  {
+   "character": "Adam",
+   "kind": "boy",
+   "pose": "standing",
+   "file": "characters/adam-standing.svg",
+   "viewBox": "0 0 1100 1060"
+  },
+  {
+   "character": "Anna (the girl)",
+   "kind": "girl",
+   "pose": "asking",
+   "file": "characters/anna-asking.svg",
+   "viewBox": "0 0 1100 1060"
+  },
+  {
+   "character": "Anna (the girl)",
+   "kind": "girl",
+   "pose": "looking up",
+   "file": "characters/anna-looking-up.svg",
+   "viewBox": "0 0 1100 1060"
+  },
+  {
+   "character": "Anna (the girl)",
+   "kind": "girl",
+   "pose": "photo",
+   "file": "characters/anna-photo.svg",
+   "viewBox": "0 0 1100 1060"
+  },
+  {
+   "character": "Anna (the girl)",
+   "kind": "girl",
+   "pose": "sitting",
+   "file": "characters/anna-sitting.svg",
+   "viewBox": "0 0 1100 1060"
+  },
+  {
+   "character": "Anna (the girl)",
+   "kind": "girl",
+   "pose": "standing",
+   "file": "characters/anna-standing.svg",
+   "viewBox": "0 0 1100 1060"
+  },
+  {
+   "character": "Ben",
+   "kind": "baby",
+   "pose": "asleep with watch",
+   "file": "characters/baby-asleep-with-watch.svg",
+   "viewBox": "0 0 760 620"
+  },
+  {
+   "character": "Ben",
+   "kind": "baby",
+   "pose": "asleep",
+   "file": "characters/baby-asleep.svg",
+   "viewBox": "0 0 760 620"
+  },
+  {
+   "character": "Ben",
+   "kind": "baby",
+   "pose": "awake",
+   "file": "characters/baby-awake.svg",
+   "viewBox": "0 0 760 620"
+  },
+  {
+   "character": "Ben",
+   "kind": "baby",
+   "pose": "looking",
+   "file": "characters/baby-looking.svg",
+   "viewBox": "0 0 760 620"
+  },
+  {
+   "character": "Ben",
+   "kind": "baby",
+   "pose": "no",
+   "file": "characters/baby-no.svg",
+   "viewBox": "0 0 760 620"
+  },
+  {
+   "character": "Ben",
+   "kind": "baby",
+   "pose": "reaching",
+   "file": "characters/baby-reaching.svg",
+   "viewBox": "0 0 760 620"
+  },
+  {
+   "character": "Ben",
+   "kind": "baby",
+   "pose": "with watch",
+   "file": "characters/baby-with-watch.svg",
+   "viewBox": "0 0 760 620"
+  },
+  {
    "character": "the bear",
    "kind": "bear",
    "pose": "eating",
@@ -90,6 +202,20 @@
    "pose": "standing",
    "file": "characters/beris-standing.svg",
    "viewBox": "0 0 1020 780"
+  },
+  {
+   "character": "Bolesław",
+   "kind": "duke",
+   "pose": "standing",
+   "file": "characters/boleslaw-standing.svg",
+   "viewBox": "0 0 1100 1060"
+  },
+  {
+   "character": "Bolesław",
+   "kind": "duke",
+   "pose": "waving",
+   "file": "characters/boleslaw-waving.svg",
+   "viewBox": "0 0 1100 1060"
   },
   {
    "character": "no name yet",
@@ -208,6 +334,48 @@
    "viewBox": "60 24 560 620"
   },
   {
+   "character": "Dad",
+   "kind": "father",
+   "pose": "asking",
+   "file": "characters/dad-asking.svg",
+   "viewBox": "0 0 1100 1060"
+  },
+  {
+   "character": "Dad",
+   "kind": "father",
+   "pose": "asleep",
+   "file": "characters/dad-asleep.svg",
+   "viewBox": "0 0 1100 1060"
+  },
+  {
+   "character": "Dad",
+   "kind": "father",
+   "pose": "holding bowl",
+   "file": "characters/dad-holding-bowl.svg",
+   "viewBox": "0 0 1100 1060"
+  },
+  {
+   "character": "Dad",
+   "kind": "father",
+   "pose": "standing",
+   "file": "characters/dad-standing.svg",
+   "viewBox": "0 0 1100 1060"
+  },
+  {
+   "character": "Dobrawa",
+   "kind": "duchess",
+   "pose": "smiling",
+   "file": "characters/dobrawa-smiling.svg",
+   "viewBox": "0 0 1100 1060"
+  },
+  {
+   "character": "Dobrawa",
+   "kind": "duchess",
+   "pose": "standing",
+   "file": "characters/dobrawa-standing.svg",
+   "viewBox": "0 0 1100 1060"
+  },
+  {
    "character": "Doctor Angel",
    "kind": "doctor",
    "pose": "asking",
@@ -269,6 +437,125 @@
    "pose": "winding",
    "file": "characters/doctor-winding.svg",
    "viewBox": "30 0 1230 1260"
+  },
+  {
+   "character": "Grandma",
+   "kind": "grandmother",
+   "pose": "asleep",
+   "file": "characters/grandma-asleep.svg",
+   "viewBox": "0 0 1100 1060"
+  },
+  {
+   "character": "Grandma",
+   "kind": "grandmother",
+   "pose": "holding bottle",
+   "file": "characters/grandma-holding-bottle.svg",
+   "viewBox": "0 0 1100 1060"
+  },
+  {
+   "character": "Grandma",
+   "kind": "grandmother",
+   "pose": "holding cup",
+   "file": "characters/grandma-holding-cup.svg",
+   "viewBox": "0 0 1100 1060"
+  },
+  {
+   "character": "Grandma",
+   "kind": "grandmother",
+   "pose": "shrugging",
+   "file": "characters/grandma-shrugging.svg",
+   "viewBox": "0 0 1100 1060"
+  },
+  {
+   "character": "Grandma",
+   "kind": "grandmother",
+   "pose": "standing indoors",
+   "file": "characters/grandma-standing-indoors.svg",
+   "viewBox": "0 0 1100 1060"
+  },
+  {
+   "character": "Grandma",
+   "kind": "grandmother",
+   "pose": "standing",
+   "file": "characters/grandma-standing.svg",
+   "viewBox": "0 0 1100 1060"
+  },
+  {
+   "character": "Grandma",
+   "kind": "grandmother",
+   "pose": "talking indoors",
+   "file": "characters/grandma-talking-indoors.svg",
+   "viewBox": "0 0 1100 1060"
+  },
+  {
+   "character": "Grandma",
+   "kind": "grandmother",
+   "pose": "talking",
+   "file": "characters/grandma-talking.svg",
+   "viewBox": "0 0 1100 1060"
+  },
+  {
+   "character": "Grandpa",
+   "kind": "grandfather",
+   "pose": "asleep",
+   "file": "characters/grandpa-asleep.svg",
+   "viewBox": "0 0 1100 1060"
+  },
+  {
+   "character": "Grandpa",
+   "kind": "grandfather",
+   "pose": "holding watch",
+   "file": "characters/grandpa-holding-watch.svg",
+   "viewBox": "0 0 1100 1060"
+  },
+  {
+   "character": "Grandpa",
+   "kind": "grandfather",
+   "pose": "pointing",
+   "file": "characters/grandpa-pointing.svg",
+   "viewBox": "0 0 1100 1060"
+  },
+  {
+   "character": "Grandpa",
+   "kind": "grandfather",
+   "pose": "sitting asking",
+   "file": "characters/grandpa-sitting-asking.svg",
+   "viewBox": "0 0 1100 1060"
+  },
+  {
+   "character": "Grandpa",
+   "kind": "grandfather",
+   "pose": "standing no watch",
+   "file": "characters/grandpa-standing-no-watch.svg",
+   "viewBox": "0 0 1100 1060"
+  },
+  {
+   "character": "Grandpa",
+   "kind": "grandfather",
+   "pose": "standing",
+   "file": "characters/grandpa-standing.svg",
+   "viewBox": "0 0 1100 1060"
+  },
+  {
+   "character": "Grandpa",
+   "kind": "grandfather",
+   "pose": "telling",
+   "file": "characters/grandpa-telling.svg",
+   "viewBox": "0 0 1100 1060"
+  },
+  {
+   "character": "Ibrahim ibn Yaqub",
+   "kind": "traveller",
+   "pose": "standing",
+   "file": "characters/ibrahim-standing.svg",
+   "viewBox": "0 0 1100 1060"
+  },
+  {
+   "character": "Ibrahim ibn Yaqub",
+   "kind": "traveller",
+   "pose": "talking",
+   "file": "characters/ibrahim-talking.svg",
+   "viewBox": "0 0 1100 1060"
   },
   {
    "character": "Iskierka",
@@ -339,6 +626,13 @@
    "pose": "offering",
    "file": "characters/krak-offering.svg",
    "viewBox": "0 0 880 1060"
+  },
+  {
+   "character": "Anna",
+   "kind": "woman",
+   "pose": "asleep",
+   "file": "characters/lady-asleep.svg",
+   "viewBox": "0 0 960 1380"
   },
   {
    "character": "Anna",
@@ -444,6 +738,62 @@
    "pose": "smiling",
    "file": "characters/margis-smiling.svg",
    "viewBox": "0 0 600 500"
+  },
+  {
+   "character": "Mieszko I as a boy",
+   "kind": "duke",
+   "pose": "eyes closed",
+   "file": "characters/mieszko-boy-eyes-closed.svg",
+   "viewBox": "0 0 1100 1060"
+  },
+  {
+   "character": "Mieszko I as a boy",
+   "kind": "duke",
+   "pose": "happy eyes open",
+   "file": "characters/mieszko-boy-happy-eyes-open.svg",
+   "viewBox": "0 0 1100 1060"
+  },
+  {
+   "character": "Mieszko I",
+   "kind": "duke",
+   "pose": "sitting",
+   "file": "characters/mieszko-sitting.svg",
+   "viewBox": "0 0 1100 1060"
+  },
+  {
+   "character": "Mieszko I",
+   "kind": "duke",
+   "pose": "smiling",
+   "file": "characters/mieszko-smiling.svg",
+   "viewBox": "0 0 1100 1060"
+  },
+  {
+   "character": "Mieszko I",
+   "kind": "duke",
+   "pose": "standing",
+   "file": "characters/mieszko-standing.svg",
+   "viewBox": "0 0 1100 1060"
+  },
+  {
+   "character": "Mieszko I",
+   "kind": "duke",
+   "pose": "surprised",
+   "file": "characters/mieszko-surprised.svg",
+   "viewBox": "0 0 1100 1060"
+  },
+  {
+   "character": "Mieszko I",
+   "kind": "duke",
+   "pose": "talking",
+   "file": "characters/mieszko-talking.svg",
+   "viewBox": "0 0 1100 1060"
+  },
+  {
+   "character": "Mother of Mieszko",
+   "kind": "woman",
+   "pose": "sitting",
+   "file": "characters/mother-sitting.svg",
+   "viewBox": "0 0 1100 1060"
   },
   {
    "character": "the storyteller",
@@ -572,6 +922,13 @@
    "viewBox": "0 0 640 410"
   },
   {
+   "character": "Siemomysł",
+   "kind": "duke",
+   "pose": "sitting",
+   "file": "characters/siemomysl-sitting.svg",
+   "viewBox": "0 0 1100 1060"
+  },
+  {
    "character": "Skuba",
    "kind": "shoemaker",
    "pose": "inviting",
@@ -644,9 +1001,39 @@
  ],
  "objects": [
   {
+   "name": "apple red",
+   "file": "objects/apple-red.svg",
+   "viewBox": "0 0 120 110"
+  },
+  {
+   "name": "apple yellow",
+   "file": "objects/apple-yellow.svg",
+   "viewBox": "0 0 120 110"
+  },
+  {
+   "name": "baby bottle",
+   "file": "objects/baby-bottle.svg",
+   "viewBox": "0 0 110 250"
+  },
+  {
+   "name": "backpack",
+   "file": "objects/backpack.svg",
+   "viewBox": "0 0 230 270"
+  },
+  {
    "name": "bandage roll",
    "file": "objects/bandage-roll.svg",
    "viewBox": "0 0 290 210"
+  },
+  {
+   "name": "bed of straw",
+   "file": "objects/bed-of-straw.svg",
+   "viewBox": "0 0 450 190"
+  },
+  {
+   "name": "big basket",
+   "file": "objects/big-basket.svg",
+   "viewBox": "0 0 250 220"
   },
   {
    "name": "boat",
@@ -662,6 +1049,16 @@
    "name": "bowl",
    "file": "objects/bowl.svg",
    "viewBox": "0 0 240 160"
+  },
+  {
+   "name": "bread",
+   "file": "objects/bread.svg",
+   "viewBox": "0 0 260 140"
+  },
+  {
+   "name": "brooch",
+   "file": "objects/brooch.svg",
+   "viewBox": "0 0 90 90"
   },
   {
    "name": "bucket empty",
@@ -694,9 +1091,29 @@
    "viewBox": "0 0 260 160"
   },
   {
+   "name": "cafe table",
+   "file": "objects/cafe-table.svg",
+   "viewBox": "0 0 540 240"
+  },
+  {
    "name": "chair",
    "file": "objects/chair.svg",
    "viewBox": "0 0 280 450"
+  },
+  {
+   "name": "clay bowl empty",
+   "file": "objects/clay-bowl-empty.svg",
+   "viewBox": "0 0 200 110"
+  },
+  {
+   "name": "clay bowl kasza",
+   "file": "objects/clay-bowl-kasza.svg",
+   "viewBox": "0 0 200 120"
+  },
+  {
+   "name": "clay cup",
+   "file": "objects/clay-cup.svg",
+   "viewBox": "0 0 100 110"
   },
   {
    "name": "cooks hat",
@@ -704,9 +1121,49 @@
    "viewBox": "0 0 350 240"
   },
   {
+   "name": "cot front",
+   "file": "objects/cot-front.svg",
+   "viewBox": "0 0 540 450"
+  },
+  {
+   "name": "cot",
+   "file": "objects/cot.svg",
+   "viewBox": "0 0 540 450"
+  },
+  {
+   "name": "cup of coffee",
+   "file": "objects/cup-of-coffee.svg",
+   "viewBox": "0 0 180 180"
+  },
+  {
+   "name": "display case",
+   "file": "objects/display-case.svg",
+   "viewBox": "0 0 330 450"
+  },
+  {
+   "name": "egg in cup",
+   "file": "objects/egg-in-cup.svg",
+   "viewBox": "0 0 100 135"
+  },
+  {
+   "name": "egg",
+   "file": "objects/egg.svg",
+   "viewBox": "0 0 90 100"
+  },
+  {
+   "name": "eggs in basket",
+   "file": "objects/eggs-in-basket.svg",
+   "viewBox": "0 0 220 140"
+  },
+  {
    "name": "fence",
    "file": "objects/fence.svg",
    "viewBox": "0 0 420 130"
+  },
+  {
+   "name": "fish on board",
+   "file": "objects/fish-on-board.svg",
+   "viewBox": "0 0 400 140"
   },
   {
    "name": "fish on plate",
@@ -729,9 +1186,29 @@
    "viewBox": "0 0 160 70"
   },
   {
+   "name": "full table",
+   "file": "objects/full-table.svg",
+   "viewBox": "0 0 960 380"
+  },
+  {
    "name": "gate",
    "file": "objects/gate.svg",
    "viewBox": "0 0 460 290"
+  },
+  {
+   "name": "hearth",
+   "file": "objects/hearth.svg",
+   "viewBox": "0 0 480 340"
+  },
+  {
+   "name": "hut table",
+   "file": "objects/hut-table.svg",
+   "viewBox": "0 0 350 230"
+  },
+  {
+   "name": "jug",
+   "file": "objects/jug.svg",
+   "viewBox": "0 0 220 230"
   },
   {
    "name": "kitchen shelf",
@@ -749,9 +1226,79 @@
    "viewBox": "0 0 220 210"
   },
   {
+   "name": "low bench",
+   "file": "objects/low-bench.svg",
+   "viewBox": "0 0 320 110"
+  },
+  {
    "name": "magnifier",
    "file": "objects/magnifier.svg",
    "viewBox": "0 0 280 284"
+  },
+  {
+   "name": "modern bowl kasza",
+   "file": "objects/modern-bowl-kasza.svg",
+   "viewBox": "0 0 200 120"
+  },
+  {
+   "name": "modern chair",
+   "file": "objects/modern-chair.svg",
+   "viewBox": "0 0 390 520"
+  },
+  {
+   "name": "modern spoon",
+   "file": "objects/modern-spoon.svg",
+   "viewBox": "0 0 70 180"
+  },
+  {
+   "name": "museum bench",
+   "file": "objects/museum-bench.svg",
+   "viewBox": "0 0 640 210"
+  },
+  {
+   "name": "night lamp",
+   "file": "objects/night-lamp.svg",
+   "viewBox": "0 0 340 430"
+  },
+  {
+   "name": "old chair",
+   "file": "objects/old-chair.svg",
+   "viewBox": "0 0 420 520"
+  },
+  {
+   "name": "old hut",
+   "file": "objects/old-hut.svg",
+   "viewBox": "0 0 920 770"
+  },
+  {
+   "name": "old page",
+   "file": "objects/old-page.svg",
+   "viewBox": "0 0 210 230"
+  },
+  {
+   "name": "old pot",
+   "file": "objects/old-pot.svg",
+   "viewBox": "0 0 180 160"
+  },
+  {
+   "name": "old table",
+   "file": "objects/old-table.svg",
+   "viewBox": "0 0 720 290"
+  },
+  {
+   "name": "page case",
+   "file": "objects/page-case.svg",
+   "viewBox": "0 0 340 430"
+  },
+  {
+   "name": "phone",
+   "file": "objects/phone.svg",
+   "viewBox": "0 0 100 180"
+  },
+  {
+   "name": "picture frame",
+   "file": "objects/picture-frame.svg",
+   "viewBox": "0 0 540 420"
   },
   {
    "name": "plate empty",
@@ -779,6 +1326,11 @@
    "viewBox": "0 0 430 270"
   },
   {
+   "name": "potatoes",
+   "file": "objects/potatoes.svg",
+   "viewBox": "0 0 240 90"
+  },
+  {
    "name": "rain drop",
    "file": "objects/rain-drop.svg",
    "viewBox": "0 0 40 64"
@@ -804,6 +1356,11 @@
    "viewBox": "0 0 44 54"
   },
   {
+   "name": "roast meat",
+   "file": "objects/roast-meat.svg",
+   "viewBox": "0 0 370 170"
+  },
+  {
    "name": "salt sack",
    "file": "objects/salt-sack.svg",
    "viewBox": "0 0 380 480"
@@ -824,14 +1381,39 @@
    "viewBox": "0 0 310 230"
   },
   {
+   "name": "shield blue",
+   "file": "objects/shield-blue.svg",
+   "viewBox": "0 0 230 230"
+  },
+  {
+   "name": "shield green",
+   "file": "objects/shield-green.svg",
+   "viewBox": "0 0 230 230"
+  },
+  {
+   "name": "shield red",
+   "file": "objects/shield-red.svg",
+   "viewBox": "0 0 230 230"
+  },
+  {
    "name": "shoe",
    "file": "objects/shoe.svg",
    "viewBox": "0 0 200 100"
   },
   {
+   "name": "slice of bread",
+   "file": "objects/slice-of-bread.svg",
+   "viewBox": "0 0 140 100"
+  },
+  {
    "name": "small cloud",
    "file": "objects/small-cloud.svg",
    "viewBox": "0 0 210 90"
+  },
+  {
+   "name": "sofa",
+   "file": "objects/sofa.svg",
+   "viewBox": "0 0 1160 430"
   },
   {
    "name": "soup pot",
@@ -854,6 +1436,11 @@
    "viewBox": "0 0 1120 204"
   },
   {
+   "name": "table with food",
+   "file": "objects/table-with-food.svg",
+   "viewBox": "0 0 720 420"
+  },
+  {
    "name": "table",
    "file": "objects/table.svg",
    "viewBox": "0 0 1120 460"
@@ -872,6 +1459,21 @@
    "name": "thought three fish",
    "file": "objects/thought-three-fish.svg",
    "viewBox": "0 0 520 250"
+  },
+  {
+   "name": "tomato",
+   "file": "objects/tomato.svg",
+   "viewBox": "0 0 150 120"
+  },
+  {
+   "name": "toy rabbit",
+   "file": "objects/toy-rabbit.svg",
+   "viewBox": "0 0 220 320"
+  },
+  {
+   "name": "umbrella",
+   "file": "objects/umbrella.svg",
+   "viewBox": "0 0 130 430"
   },
   {
    "name": "well empty",
@@ -902,6 +1504,11 @@
    "name": "wooden bowl",
    "file": "objects/wooden-bowl.svg",
    "viewBox": "0 0 130 76"
+  },
+  {
+   "name": "wristwatch",
+   "file": "objects/wristwatch.svg",
+   "viewBox": "0 0 400 140"
   }
  ],
  "backgrounds": [
@@ -946,6 +1553,11 @@
    "viewBox": "0 0 1200 800"
   },
   {
+   "name": "fort at the lake",
+   "file": "backgrounds/fort-at-the-lake.svg",
+   "viewBox": "0 0 1200 800"
+  },
+  {
    "name": "garden evening",
    "file": "backgrounds/garden-evening.svg",
    "viewBox": "0 0 1200 800"
@@ -961,13 +1573,28 @@
    "viewBox": "0 0 1200 800"
   },
   {
+   "name": "hut inside",
+   "file": "backgrounds/hut-inside.svg",
+   "viewBox": "0 0 1200 800"
+  },
+  {
    "name": "kitchen",
    "file": "backgrounds/kitchen.svg",
    "viewBox": "0 -600 1200 1128"
   },
   {
+   "name": "living room",
+   "file": "backgrounds/living-room.svg",
+   "viewBox": "0 0 1200 1400"
+  },
+  {
    "name": "market evening",
    "file": "backgrounds/market-evening.svg",
+   "viewBox": "0 0 1200 800"
+  },
+  {
+   "name": "museum room",
+   "file": "backgrounds/museum-room.svg",
    "viewBox": "0 0 1200 800"
   },
   {
@@ -1004,6 +1631,11 @@
    "name": "surgery",
    "file": "backgrounds/surgery.svg",
    "viewBox": "0 -600 1200 1128"
+  },
+  {
+   "name": "wooden hall",
+   "file": "backgrounds/wooden-hall.svg",
+   "viewBox": "0 0 1200 800"
   }
  ]
 }
