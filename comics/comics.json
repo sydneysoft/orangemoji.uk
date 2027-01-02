@@ -341,6 +341,34 @@
    "viewBox": "60 24 560 620"
   },
   {
+   "character": "Clerk",
+   "kind": "woman",
+   "pose": "holding",
+   "file": "characters/clerk-holding.svg",
+   "viewBox": "-140 0 960 1380"
+  },
+  {
+   "character": "Clerk",
+   "kind": "woman",
+   "pose": "presenting",
+   "file": "characters/clerk-presenting.svg",
+   "viewBox": "-140 0 960 1380"
+  },
+  {
+   "character": "Clerk",
+   "kind": "woman",
+   "pose": "smiling",
+   "file": "characters/clerk-smiling.svg",
+   "viewBox": "-140 0 960 1380"
+  },
+  {
+   "character": "Clerk",
+   "kind": "woman",
+   "pose": "worried",
+   "file": "characters/clerk-worried.svg",
+   "viewBox": "-140 0 960 1380"
+  },
+  {
    "character": "Dad",
    "kind": "father",
    "pose": "asking",
@@ -747,6 +775,20 @@
    "viewBox": "0 0 600 500"
   },
   {
+   "character": "Mark",
+   "kind": "man",
+   "pose": "asking",
+   "file": "characters/mark-asking.svg",
+   "viewBox": "0 0 1100 1060"
+  },
+  {
+   "character": "Mark",
+   "kind": "man",
+   "pose": "standing",
+   "file": "characters/mark-standing.svg",
+   "viewBox": "0 0 1100 1060"
+  },
+  {
    "character": "Mieszko I as a boy",
    "kind": "duke",
    "pose": "eyes closed",
@@ -1118,6 +1160,16 @@
    "viewBox": "0 0 300 170"
   },
   {
+   "name": "camera",
+   "file": "objects/camera.svg",
+   "viewBox": "0 0 220 150"
+  },
+  {
+   "name": "car",
+   "file": "objects/car.svg",
+   "viewBox": "0 0 1220 440"
+  },
+  {
    "name": "carrot",
    "file": "objects/carrot.svg",
    "viewBox": "0 0 300 100"
@@ -1228,6 +1280,11 @@
    "viewBox": "0 0 150 230"
   },
   {
+   "name": "fountain",
+   "file": "objects/fountain.svg",
+   "viewBox": "0 0 560 380"
+  },
+  {
    "name": "fridge open",
    "file": "objects/fridge-open.svg",
    "viewBox": "0 0 460 660"
@@ -1256,6 +1313,11 @@
    "name": "hut table",
    "file": "objects/hut-table.svg",
    "viewBox": "0 0 350 230"
+  },
+  {
+   "name": "ice cream",
+   "file": "objects/ice-cream.svg",
+   "viewBox": "0 0 170 210"
   },
   {
    "name": "jug",
@@ -1366,6 +1428,11 @@
    "name": "page case",
    "file": "objects/page-case.svg",
    "viewBox": "0 0 340 430"
+  },
+  {
+   "name": "passport",
+   "file": "objects/passport.svg",
+   "viewBox": "0 0 140 170"
   },
   {
    "name": "phone",
@@ -1605,6 +1672,11 @@
  ],
  "backgrounds": [
   {
+   "name": "airport",
+   "file": "backgrounds/airport.svg",
+   "viewBox": "0 0 1200 800"
+  },
+  {
    "name": "cave kitchen",
    "file": "backgrounds/cave-kitchen.svg",
    "viewBox": "0 0 1200 800"
@@ -1690,6 +1762,11 @@
    "viewBox": "0 0 1200 800"
   },
   {
+   "name": "park",
+   "file": "backgrounds/park.svg",
+   "viewBox": "0 0 1200 800"
+  },
+  {
    "name": "river cave low",
    "file": "backgrounds/river-cave-low.svg",
    "viewBox": "0 0 1200 800"
@@ -1710,8 +1787,18 @@
    "viewBox": "0 0 1200 800"
   },
   {
+   "name": "road bridge",
+   "file": "backgrounds/road-bridge.svg",
+   "viewBox": "0 0 1200 800"
+  },
+  {
    "name": "square",
    "file": "backgrounds/square.svg",
+   "viewBox": "0 0 1200 800"
+  },
+  {
+   "name": "station",
+   "file": "backgrounds/station.svg",
    "viewBox": "0 0 1200 800"
   },
   {
