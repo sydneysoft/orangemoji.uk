@@ -180,6 +180,76 @@
    "viewBox": "30 0 1230 1260"
   },
   {
+   "character": "Iskierka",
+   "kind": "dragon",
+   "pose": "blushing",
+   "file": "characters/iskierka-blushing.svg",
+   "viewBox": "0 0 1830 920"
+  },
+  {
+   "character": "Iskierka",
+   "kind": "dragon",
+   "pose": "cooking",
+   "file": "characters/iskierka-cooking.svg",
+   "viewBox": "0 0 1120 1260"
+  },
+  {
+   "character": "Iskierka",
+   "kind": "dragon",
+   "pose": "drinking",
+   "file": "characters/iskierka-drinking.svg",
+   "viewBox": "0 0 1830 920"
+  },
+  {
+   "character": "Iskierka",
+   "kind": "dragon",
+   "pose": "gentle-flame",
+   "file": "characters/iskierka-gentle-flame.svg",
+   "viewBox": "0 0 1830 920"
+  },
+  {
+   "character": "Iskierka",
+   "kind": "dragon",
+   "pose": "happy-pot",
+   "file": "characters/iskierka-happy-pot.svg",
+   "viewBox": "0 0 1120 1260"
+  },
+  {
+   "character": "Iskierka",
+   "kind": "dragon",
+   "pose": "looking-down",
+   "file": "characters/iskierka-looking-down.svg",
+   "viewBox": "0 0 1830 920"
+  },
+  {
+   "character": "Iskierka",
+   "kind": "dragon",
+   "pose": "smiling",
+   "file": "characters/iskierka-smiling.svg",
+   "viewBox": "0 0 1830 920"
+  },
+  {
+   "character": "Iskierka",
+   "kind": "dragon",
+   "pose": "telling",
+   "file": "characters/iskierka-telling.svg",
+   "viewBox": "0 0 1830 920"
+  },
+  {
+   "character": "King Krak",
+   "kind": "king",
+   "pose": "cold-soup",
+   "file": "characters/krak-cold-soup.svg",
+   "viewBox": "0 0 880 1060"
+  },
+  {
+   "character": "King Krak",
+   "kind": "king",
+   "pose": "offering",
+   "file": "characters/krak-offering.svg",
+   "viewBox": "0 0 880 1060"
+  },
+  {
    "character": "Anna",
    "kind": "woman",
    "pose": "comforting",
@@ -269,6 +339,76 @@
    "pose": "winking",
    "file": "characters/parrot-winking.svg",
    "viewBox": "-20 -44 640 560"
+  },
+  {
+   "character": "Skuba",
+   "kind": "shoemaker",
+   "pose": "inviting",
+   "file": "characters/skuba-inviting.svg",
+   "viewBox": "0 0 800 1040"
+  },
+  {
+   "character": "Skuba",
+   "kind": "shoemaker",
+   "pose": "laughing",
+   "file": "characters/skuba-laughing.svg",
+   "viewBox": "0 0 800 1040"
+  },
+  {
+   "character": "Skuba",
+   "kind": "shoemaker",
+   "pose": "listening",
+   "file": "characters/skuba-listening.svg",
+   "viewBox": "0 0 800 1040"
+  },
+  {
+   "character": "Skuba",
+   "kind": "shoemaker",
+   "pose": "peeping",
+   "file": "characters/skuba-peeping.svg",
+   "viewBox": "0 0 800 1040"
+  },
+  {
+   "character": "Skuba",
+   "kind": "shoemaker",
+   "pose": "pleased",
+   "file": "characters/skuba-pleased.svg",
+   "viewBox": "0 0 800 1040"
+  },
+  {
+   "character": "Skuba",
+   "kind": "shoemaker",
+   "pose": "polite",
+   "file": "characters/skuba-polite.svg",
+   "viewBox": "0 0 800 1040"
+  },
+  {
+   "character": "Skuba",
+   "kind": "shoemaker",
+   "pose": "presenting",
+   "file": "characters/skuba-presenting.svg",
+   "viewBox": "0 0 800 1040"
+  },
+  {
+   "character": "Skuba",
+   "kind": "shoemaker",
+   "pose": "understands",
+   "file": "characters/skuba-understands.svg",
+   "viewBox": "0 0 800 1040"
+  },
+  {
+   "character": "Mrs Zofia",
+   "kind": "neighbour",
+   "pose": "bucket",
+   "file": "characters/zofia-bucket.svg",
+   "viewBox": "0 0 820 1040"
+  },
+  {
+   "character": "Mrs Zofia",
+   "kind": "neighbour",
+   "pose": "clapping",
+   "file": "characters/zofia-clapping.svg",
+   "viewBox": "0 0 820 1040"
   }
  ],
  "objects": [
@@ -278,9 +418,44 @@
    "viewBox": "0 0 290 210"
   },
   {
+   "name": "boat",
+   "file": "objects/boat.svg",
+   "viewBox": "0 0 320 180"
+  },
+  {
+   "name": "boot",
+   "file": "objects/boot.svg",
+   "viewBox": "0 0 200 190"
+  },
+  {
+   "name": "bowl",
+   "file": "objects/bowl.svg",
+   "viewBox": "0 0 240 160"
+  },
+  {
+   "name": "bucket empty",
+   "file": "objects/bucket-empty.svg",
+   "viewBox": "0 0 260 260"
+  },
+  {
+   "name": "bucket full",
+   "file": "objects/bucket-full.svg",
+   "viewBox": "0 0 260 370"
+  },
+  {
+   "name": "bush",
+   "file": "objects/bush.svg",
+   "viewBox": "0 0 420 160"
+  },
+  {
    "name": "chair",
    "file": "objects/chair.svg",
    "viewBox": "0 0 280 450"
+  },
+  {
+   "name": "cooks hat",
+   "file": "objects/cooks-hat.svg",
+   "viewBox": "0 0 350 240"
   },
   {
    "name": "fish on plate",
@@ -293,9 +468,19 @@
    "viewBox": "0 0 300 160"
   },
   {
+   "name": "flame",
+   "file": "objects/flame.svg",
+   "viewBox": "0 0 160 70"
+  },
+  {
    "name": "kitchen shelf",
    "file": "objects/kitchen-shelf.svg",
    "viewBox": "0 0 320 290"
+  },
+  {
+   "name": "ladle",
+   "file": "objects/ladle.svg",
+   "viewBox": "0 0 120 370"
   },
   {
    "name": "lamp",
@@ -323,9 +508,44 @@
    "viewBox": "0 0 380 110"
   },
   {
+   "name": "pot empty",
+   "file": "objects/pot-empty.svg",
+   "viewBox": "0 0 430 270"
+  },
+  {
+   "name": "pot full",
+   "file": "objects/pot-full.svg",
+   "viewBox": "0 0 430 270"
+  },
+  {
+   "name": "salt sack",
+   "file": "objects/salt-sack.svg",
+   "viewBox": "0 0 380 480"
+  },
+  {
+   "name": "salty fish on plate",
+   "file": "objects/salty-fish-on-plate.svg",
+   "viewBox": "0 0 390 190"
+  },
+  {
+   "name": "salty fish",
+   "file": "objects/salty-fish.svg",
+   "viewBox": "0 0 310 160"
+  },
+  {
    "name": "shelf",
    "file": "objects/shelf.svg",
    "viewBox": "0 0 310 230"
+  },
+  {
+   "name": "shoe",
+   "file": "objects/shoe.svg",
+   "viewBox": "0 0 200 100"
+  },
+  {
+   "name": "spoon",
+   "file": "objects/spoon.svg",
+   "viewBox": "0 0 80 250"
   },
   {
    "name": "table cloth short",
@@ -353,6 +573,21 @@
    "viewBox": "30 0 360 290"
   },
   {
+   "name": "thought three fish",
+   "file": "objects/thought-three-fish.svg",
+   "viewBox": "0 0 520 250"
+  },
+  {
+   "name": "well empty",
+   "file": "objects/well-empty.svg",
+   "viewBox": "0 0 450 590"
+  },
+  {
+   "name": "well full",
+   "file": "objects/well-full.svg",
+   "viewBox": "0 0 450 590"
+  },
+  {
    "name": "window curtains",
    "file": "objects/window-curtains.svg",
    "viewBox": "0 0 362 370"
@@ -370,6 +605,11 @@
  ],
  "backgrounds": [
   {
+   "name": "cave kitchen",
+   "file": "backgrounds/cave-kitchen.svg",
+   "viewBox": "0 0 1200 800"
+  },
+  {
    "name": "floor",
    "file": "backgrounds/floor.svg",
    "viewBox": "0 0 1200 220"
@@ -378,6 +618,41 @@
    "name": "kitchen",
    "file": "backgrounds/kitchen.svg",
    "viewBox": "0 -600 1200 1128"
+  },
+  {
+   "name": "market evening",
+   "file": "backgrounds/market-evening.svg",
+   "viewBox": "0 0 1200 800"
+  },
+  {
+   "name": "river cave low",
+   "file": "backgrounds/river-cave-low.svg",
+   "viewBox": "0 0 1200 800"
+  },
+  {
+   "name": "river cave",
+   "file": "backgrounds/river-cave.svg",
+   "viewBox": "0 0 1200 800"
+  },
+  {
+   "name": "river town low",
+   "file": "backgrounds/river-town-low.svg",
+   "viewBox": "0 0 1200 800"
+  },
+  {
+   "name": "river town",
+   "file": "backgrounds/river-town.svg",
+   "viewBox": "0 0 1200 800"
+  },
+  {
+   "name": "square",
+   "file": "backgrounds/square.svg",
+   "viewBox": "0 0 1200 800"
+  },
+  {
+   "name": "street",
+   "file": "backgrounds/street.svg",
+   "viewBox": "0 0 1200 800"
   },
   {
    "name": "surgery",
