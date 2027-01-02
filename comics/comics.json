@@ -10,8 +10,22 @@
   {
    "character": "Adam",
    "kind": "boy",
+   "pose": "laughing",
+   "file": "characters/adam-laughing.svg",
+   "viewBox": "0 0 1100 1060"
+  },
+  {
+   "character": "Adam",
+   "kind": "boy",
    "pose": "looking up",
    "file": "characters/adam-looking-up.svg",
+   "viewBox": "0 0 1100 1060"
+  },
+  {
+   "character": "Adam",
+   "kind": "boy",
+   "pose": "sad",
+   "file": "characters/adam-sad.svg",
    "viewBox": "0 0 1100 1060"
   },
   {
@@ -882,6 +896,13 @@
   {
    "character": "Anna",
    "kind": "woman",
+   "pose": "dancing",
+   "file": "characters/lady-dancing.svg",
+   "viewBox": "0 0 960 1380"
+  },
+  {
+   "character": "Anna",
+   "kind": "woman",
    "pose": "hips",
    "file": "characters/lady-hips.svg",
    "viewBox": "-140 0 960 1380"
@@ -1010,6 +1031,20 @@
    "kind": "man",
    "pose": "in bed standing",
    "file": "characters/mark-in-bed-standing.svg",
+   "viewBox": "0 0 1100 1060"
+  },
+  {
+   "character": "Mark",
+   "kind": "man",
+   "pose": "laughing",
+   "file": "characters/mark-laughing.svg",
+   "viewBox": "0 0 1100 1060"
+  },
+  {
+   "character": "Mark",
+   "kind": "man",
+   "pose": "sad",
+   "file": "characters/mark-sad.svg",
    "viewBox": "0 0 1100 1060"
   },
   {
@@ -1401,6 +1436,11 @@
    "viewBox": "0 0 290 210"
   },
   {
+   "name": "bathtub",
+   "file": "objects/bathtub.svg",
+   "viewBox": "0 0 780 350"
+  },
+  {
    "name": "bed of straw",
    "file": "objects/bed-of-straw.svg",
    "viewBox": "0 0 450 190"
@@ -1486,6 +1526,11 @@
    "viewBox": "0 0 540 240"
   },
   {
+   "name": "cake small",
+   "file": "objects/cake-small.svg",
+   "viewBox": "0 0 270 95"
+  },
+  {
    "name": "cake",
    "file": "objects/cake.svg",
    "viewBox": "0 0 300 170"
@@ -1564,6 +1609,11 @@
    "name": "display case",
    "file": "objects/display-case.svg",
    "viewBox": "0 0 330 450"
+  },
+  {
+   "name": "duck",
+   "file": "objects/duck.svg",
+   "viewBox": "0 0 210 160"
   },
   {
    "name": "egg in cup",
@@ -1796,6 +1846,11 @@
    "viewBox": "0 0 210 60"
   },
   {
+   "name": "pencil",
+   "file": "objects/pencil.svg",
+   "viewBox": "0 0 215 50"
+  },
+  {
    "name": "phone",
    "file": "objects/phone.svg",
    "viewBox": "0 0 100 180"
@@ -1844,6 +1899,11 @@
    "name": "potatoes",
    "file": "objects/potatoes.svg",
    "viewBox": "0 0 240 90"
+  },
+  {
+   "name": "radio",
+   "file": "objects/radio.svg",
+   "viewBox": "0 0 270 205"
   },
   {
    "name": "rain drop",
@@ -1966,6 +2026,11 @@
    "viewBox": "0 0 340 270"
   },
   {
+   "name": "sunglasses",
+   "file": "objects/sunglasses.svg",
+   "viewBox": "0 0 230 80"
+  },
+  {
    "name": "table cloth short",
    "file": "objects/table-cloth-short.svg",
    "viewBox": "0 0 640 204"
@@ -2009,6 +2074,11 @@
    "name": "tomato",
    "file": "objects/tomato.svg",
    "viewBox": "0 0 150 120"
+  },
+  {
+   "name": "towel",
+   "file": "objects/towel.svg",
+   "viewBox": "0 0 250 115"
   },
   {
    "name": "toy rabbit",
@@ -2073,6 +2143,11 @@
    "viewBox": "0 0 1200 800"
   },
   {
+   "name": "bathroom",
+   "file": "backgrounds/bathroom.svg",
+   "viewBox": "0 0 1200 1600"
+  },
+  {
    "name": "bedroom morning",
    "file": "backgrounds/bedroom-morning.svg",
    "viewBox": "0 0 1200 1600"
@@ -2088,9 +2163,19 @@
    "viewBox": "0 0 1200 1600"
   },
   {
+   "name": "cafe",
+   "file": "backgrounds/cafe.svg",
+   "viewBox": "0 0 1200 1600"
+  },
+  {
    "name": "cave kitchen",
    "file": "backgrounds/cave-kitchen.svg",
    "viewBox": "0 0 1200 800"
+  },
+  {
+   "name": "classroom",
+   "file": "backgrounds/classroom.svg",
+   "viewBox": "0 0 1200 1600"
   },
   {
    "name": "doorway",
@@ -2163,6 +2248,11 @@
    "viewBox": "0 -600 1200 1128"
   },
   {
+   "name": "living room rain",
+   "file": "backgrounds/living-room-rain.svg",
+   "viewBox": "0 0 1200 1600"
+  },
+  {
    "name": "living room",
    "file": "backgrounds/living-room.svg",
    "viewBox": "0 0 1200 1400"
@@ -2188,9 +2278,24 @@
    "viewBox": "0 0 1200 800"
   },
   {
+   "name": "office hall",
+   "file": "backgrounds/office-hall.svg",
+   "viewBox": "0 0 1200 1600"
+  },
+  {
+   "name": "office",
+   "file": "backgrounds/office.svg",
+   "viewBox": "0 0 1200 1600"
+  },
+  {
    "name": "park",
    "file": "backgrounds/park.svg",
    "viewBox": "0 0 1200 800"
+  },
+  {
+   "name": "post office",
+   "file": "backgrounds/post-office.svg",
+   "viewBox": "0 0 1200 1600"
   },
   {
    "name": "river cave low",
