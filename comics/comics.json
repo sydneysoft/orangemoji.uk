@@ -581,6 +581,13 @@
   {
    "character": "Grandpa",
    "kind": "grandfather",
+   "pose": "glasses sad",
+   "file": "characters/grandpa-glasses-sad.svg",
+   "viewBox": "0 0 1100 1060"
+  },
+  {
+   "character": "Grandpa",
+   "kind": "grandfather",
    "pose": "glasses standing",
    "file": "characters/grandpa-glasses-standing.svg",
    "viewBox": "0 0 1100 1060"
