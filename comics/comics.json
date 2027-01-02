@@ -108,13 +108,6 @@
   {
    "character": "Ben",
    "kind": "baby",
-   "pose": "with key",
-   "file": "characters/baby-with-key.svg",
-   "viewBox": "0 0 760 620"
-  },
-  {
-   "character": "Ben",
-   "kind": "baby",
    "pose": "with watch",
    "file": "characters/baby-with-watch.svg",
    "viewBox": "0 0 760 620"
@@ -1203,11 +1196,6 @@
    "viewBox": "0 0 460 290"
   },
   {
-   "name": "glass of water",
-   "file": "objects/glass-of-water.svg",
-   "viewBox": "0 0 130 210"
-  },
-  {
    "name": "hearth",
    "file": "objects/hearth.svg",
    "viewBox": "0 0 480 340"
@@ -1221,11 +1209,6 @@
    "name": "jug",
    "file": "objects/jug.svg",
    "viewBox": "0 0 220 230"
-  },
-  {
-   "name": "key",
-   "file": "objects/key.svg",
-   "viewBox": "0 0 300 120"
   },
   {
    "name": "kitchen shelf",
