@@ -13,6 +13,10 @@ then saved here.
 - `backgrounds/`: the surgery, the kitchen, the floor; for Kraków the street, the square, the market, the river and the cave kitchen;
   for the Lithuanian farm the yard, the garden, the gate, the field and the forest.
 
+Also here: Adam and Anna with Grandma and Grandpa (the history books), Mieszko I with his family and Ibrahim ibn Yaqub, the
+museum, the wooden hall, the hut and the fort at the lake; and the family of the chapter stories: the baby Ben, Dad, Anna,
+the cot, the sofa and the living room. The story tool in design-studio (`appgen/story-studio`) builds its scenes from this folder.
+
 First used in "Max at the doctor's" (StoryLingo, A1, chapter 4) and "The Thirsty Dragon" (StoryLingo picture book, A2)
 and "Dangus griūva" (StoryLingo picture book, A2).
 
