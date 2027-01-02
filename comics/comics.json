@@ -108,6 +108,13 @@
   {
    "character": "Ben",
    "kind": "baby",
+   "pose": "with key",
+   "file": "characters/baby-with-key.svg",
+   "viewBox": "0 0 760 620"
+  },
+  {
+   "character": "Ben",
+   "kind": "baby",
    "pose": "with watch",
    "file": "characters/baby-with-watch.svg",
    "viewBox": "0 0 760 620"
@@ -1021,6 +1028,11 @@
    "viewBox": "0 0 230 270"
   },
   {
+   "name": "banana",
+   "file": "objects/banana.svg",
+   "viewBox": "0 0 240 120"
+  },
+  {
    "name": "bandage roll",
    "file": "objects/bandage-roll.svg",
    "viewBox": "0 0 290 210"
@@ -1039,6 +1051,11 @@
    "name": "boat",
    "file": "objects/boat.svg",
    "viewBox": "0 0 320 180"
+  },
+  {
+   "name": "book",
+   "file": "objects/book.svg",
+   "viewBox": "0 0 270 100"
   },
   {
    "name": "boot",
@@ -1096,9 +1113,24 @@
    "viewBox": "0 0 540 240"
   },
   {
+   "name": "cake",
+   "file": "objects/cake.svg",
+   "viewBox": "0 0 300 170"
+  },
+  {
+   "name": "carrot",
+   "file": "objects/carrot.svg",
+   "viewBox": "0 0 300 100"
+  },
+  {
    "name": "chair",
    "file": "objects/chair.svg",
    "viewBox": "0 0 280 450"
+  },
+  {
+   "name": "cheese",
+   "file": "objects/cheese.svg",
+   "viewBox": "0 0 220 130"
   },
   {
    "name": "clay bowl empty",
@@ -1114,6 +1146,11 @@
    "name": "clay cup",
    "file": "objects/clay-cup.svg",
    "viewBox": "0 0 100 110"
+  },
+  {
+   "name": "coin",
+   "file": "objects/coin.svg",
+   "viewBox": "0 0 110 100"
   },
   {
    "name": "cooks hat",
@@ -1186,6 +1223,16 @@
    "viewBox": "0 0 160 70"
   },
   {
+   "name": "flower",
+   "file": "objects/flower.svg",
+   "viewBox": "0 0 150 230"
+  },
+  {
+   "name": "fridge open",
+   "file": "objects/fridge-open.svg",
+   "viewBox": "0 0 460 660"
+  },
+  {
    "name": "full table",
    "file": "objects/full-table.svg",
    "viewBox": "0 0 960 380"
@@ -1194,6 +1241,11 @@
    "name": "gate",
    "file": "objects/gate.svg",
    "viewBox": "0 0 460 290"
+  },
+  {
+   "name": "glass of water",
+   "file": "objects/glass-of-water.svg",
+   "viewBox": "0 0 130 210"
   },
   {
    "name": "hearth",
@@ -1211,6 +1263,11 @@
    "viewBox": "0 0 220 230"
   },
   {
+   "name": "key",
+   "file": "objects/key.svg",
+   "viewBox": "0 0 300 120"
+  },
+  {
    "name": "kitchen shelf",
    "file": "objects/kitchen-shelf.svg",
    "viewBox": "0 0 320 290"
@@ -1226,6 +1283,11 @@
    "viewBox": "0 0 220 210"
   },
   {
+   "name": "letter",
+   "file": "objects/letter.svg",
+   "viewBox": "0 0 220 150"
+  },
+  {
    "name": "low bench",
    "file": "objects/low-bench.svg",
    "viewBox": "0 0 320 110"
@@ -1234,6 +1296,16 @@
    "name": "magnifier",
    "file": "objects/magnifier.svg",
    "viewBox": "0 0 280 284"
+  },
+  {
+   "name": "map",
+   "file": "objects/map.svg",
+   "viewBox": "0 0 330 230"
+  },
+  {
+   "name": "milk",
+   "file": "objects/milk.svg",
+   "viewBox": "0 0 110 230"
   },
   {
    "name": "modern bowl kasza",
@@ -1284,6 +1356,11 @@
    "name": "old table",
    "file": "objects/old-table.svg",
    "viewBox": "0 0 720 290"
+  },
+  {
+   "name": "onion",
+   "file": "objects/onion.svg",
+   "viewBox": "0 0 160 185"
   },
   {
    "name": "page case",
@@ -1426,6 +1503,16 @@
    "viewBox": "0 0 80 250"
   },
   {
+   "name": "strawberry",
+   "file": "objects/strawberry.svg",
+   "viewBox": "0 0 140 150"
+  },
+  {
+   "name": "suitcase",
+   "file": "objects/suitcase.svg",
+   "viewBox": "0 0 340 270"
+  },
+  {
    "name": "table cloth short",
    "file": "objects/table-cloth-short.svg",
    "viewBox": "0 0 640 204"
@@ -1459,6 +1546,11 @@
    "name": "thought three fish",
    "file": "objects/thought-three-fish.svg",
    "viewBox": "0 0 520 250"
+  },
+  {
+   "name": "ticket",
+   "file": "objects/ticket.svg",
+   "viewBox": "0 0 210 90"
   },
   {
    "name": "tomato",
