@@ -516,6 +516,41 @@
    "viewBox": "30 0 1230 1260"
   },
   {
+   "character": "dog",
+   "kind": "dog",
+   "pose": "asleep",
+   "file": "characters/dog-asleep.svg",
+   "viewBox": "0 0 590 280"
+  },
+  {
+   "character": "dog",
+   "kind": "dog",
+   "pose": "happy",
+   "file": "characters/dog-happy.svg",
+   "viewBox": "0 0 470 455"
+  },
+  {
+   "character": "dog",
+   "kind": "dog",
+   "pose": "in-bag-loud",
+   "file": "characters/dog-in-bag-loud.svg",
+   "viewBox": "0 0 480 490"
+  },
+  {
+   "character": "dog",
+   "kind": "dog",
+   "pose": "in-bag",
+   "file": "characters/dog-in-bag.svg",
+   "viewBox": "0 0 480 490"
+  },
+  {
+   "character": "dog",
+   "kind": "dog",
+   "pose": "looking",
+   "file": "characters/dog-looking.svg",
+   "viewBox": "0 0 470 455"
+  },
+  {
    "character": "Grandma",
    "kind": "grandmother",
    "pose": "asleep",
@@ -1146,6 +1181,27 @@
    "viewBox": "0 0 620 440"
   },
   {
+   "character": "tiger",
+   "kind": "cat",
+   "pose": "asleep",
+   "file": "characters/tiger-asleep.svg",
+   "viewBox": "0 0 420 280"
+  },
+  {
+   "character": "tiger",
+   "kind": "cat",
+   "pose": "looking",
+   "file": "characters/tiger-looking.svg",
+   "viewBox": "0 0 400 432"
+  },
+  {
+   "character": "tiger",
+   "kind": "cat",
+   "pose": "wish",
+   "file": "characters/tiger-wish.svg",
+   "viewBox": "0 0 400 432"
+  },
+  {
    "character": "Mrs Zofia",
    "kind": "neighbour",
    "pose": "bucket",
@@ -1170,6 +1226,26 @@
    "name": "apple yellow",
    "file": "objects/apple-yellow.svg",
    "viewBox": "0 0 120 110"
+  },
+  {
+   "name": "apples-1",
+   "file": "objects/apples-1.svg",
+   "viewBox": "0 0 400 120"
+  },
+  {
+   "name": "apples-10",
+   "file": "objects/apples-10.svg",
+   "viewBox": "0 0 400 270"
+  },
+  {
+   "name": "apples-5",
+   "file": "objects/apples-5.svg",
+   "viewBox": "0 0 400 170"
+  },
+  {
+   "name": "apples-8",
+   "file": "objects/apples-8.svg",
+   "viewBox": "0 0 400 220"
   },
   {
    "name": "baby bottle",
@@ -1422,6 +1498,16 @@
    "viewBox": "0 0 130 210"
   },
   {
+   "name": "half-apple",
+   "file": "objects/half-apple.svg",
+   "viewBox": "0 0 140 112"
+  },
+  {
+   "name": "hammer",
+   "file": "objects/hammer.svg",
+   "viewBox": "0 0 270 130"
+  },
+  {
    "name": "hearth",
    "file": "objects/hearth.svg",
    "viewBox": "0 0 480 340"
@@ -1667,6 +1753,11 @@
    "viewBox": "0 0 200 100"
   },
   {
+   "name": "shopping-bag",
+   "file": "objects/shopping-bag.svg",
+   "viewBox": "0 0 330 450"
+  },
+  {
    "name": "slice of bread",
    "file": "objects/slice-of-bread.svg",
    "viewBox": "0 0 140 100"
@@ -1695,6 +1786,11 @@
    "name": "spoon",
    "file": "objects/spoon.svg",
    "viewBox": "0 0 80 250"
+  },
+  {
+   "name": "stone",
+   "file": "objects/stone.svg",
+   "viewBox": "0 0 190 112"
   },
   {
    "name": "strawberry",
