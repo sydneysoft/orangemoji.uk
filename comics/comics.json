@@ -1,6 +1,97 @@
 {
  "characters": [
   {
+   "character": "the bear",
+   "kind": "bear",
+   "pose": "eating",
+   "file": "characters/bear-eating.svg",
+   "viewBox": "0 0 780 740"
+  },
+  {
+   "character": "the bear",
+   "kind": "bear",
+   "pose": "laughing",
+   "file": "characters/bear-laughing.svg",
+   "viewBox": "0 0 780 740"
+  },
+  {
+   "character": "the bear",
+   "kind": "bear",
+   "pose": "offering",
+   "file": "characters/bear-offering.svg",
+   "viewBox": "0 0 780 740"
+  },
+  {
+   "character": "the bear",
+   "kind": "bear",
+   "pose": "pointing",
+   "file": "characters/bear-pointing.svg",
+   "viewBox": "0 0 780 740"
+  },
+  {
+   "character": "the bear",
+   "kind": "bear",
+   "pose": "smiling",
+   "file": "characters/bear-smiling.svg",
+   "viewBox": "0 0 780 740"
+  },
+  {
+   "character": "the bear",
+   "kind": "bear",
+   "pose": "surprised",
+   "file": "characters/bear-surprised.svg",
+   "viewBox": "0 0 780 740"
+  },
+  {
+   "character": "Bėris",
+   "kind": "horse",
+   "pose": "asking",
+   "file": "characters/beris-asking.svg",
+   "viewBox": "0 0 1020 780"
+  },
+  {
+   "character": "Bėris",
+   "kind": "horse",
+   "pose": "galloping with three friends",
+   "file": "characters/beris-galloping-with-three-friends.svg",
+   "viewBox": "0 0 1000 860"
+  },
+  {
+   "character": "Bėris",
+   "kind": "horse",
+   "pose": "galloping",
+   "file": "characters/beris-galloping.svg",
+   "viewBox": "0 0 1020 780"
+  },
+  {
+   "character": "Bėris",
+   "kind": "horse",
+   "pose": "grazing",
+   "file": "characters/beris-grazing.svg",
+   "viewBox": "0 0 1020 780"
+  },
+  {
+   "character": "Bėris",
+   "kind": "horse",
+   "pose": "laughing",
+   "file": "characters/beris-laughing.svg",
+   "viewBox": "0 0 1020 780"
+  },
+  {
+   "character": "Bėris",
+   "kind": "horse",
+   "pose": "looking",
+   "file": "characters/beris-looking.svg",
+   "viewBox": "0 0 1020 780"
+  },
+  {
+   "character": "Bėris",
+   "kind": "horse",
+   "pose": "standing",
+   "file": "characters/beris-standing.svg",
+   "viewBox": "0 0 1020 780"
+  },
+  {
    "character": "no name yet",
    "kind": "boy",
    "pose": "explaining",
@@ -313,6 +404,48 @@
    "viewBox": "-140 0 960 1380"
   },
   {
+   "character": "Margis",
+   "kind": "dog",
+   "pose": "laughing",
+   "file": "characters/margis-laughing.svg",
+   "viewBox": "0 0 600 500"
+  },
+  {
+   "character": "Margis",
+   "kind": "dog",
+   "pose": "listening",
+   "file": "characters/margis-listening.svg",
+   "viewBox": "0 0 600 500"
+  },
+  {
+   "character": "Margis",
+   "kind": "dog",
+   "pose": "riding",
+   "file": "characters/margis-riding.svg",
+   "viewBox": "0 0 600 500"
+  },
+  {
+   "character": "Margis",
+   "kind": "dog",
+   "pose": "running",
+   "file": "characters/margis-running.svg",
+   "viewBox": "0 0 600 500"
+  },
+  {
+   "character": "Margis",
+   "kind": "dog",
+   "pose": "sitting",
+   "file": "characters/margis-sitting.svg",
+   "viewBox": "0 0 600 500"
+  },
+  {
+   "character": "Margis",
+   "kind": "dog",
+   "pose": "smiling",
+   "file": "characters/margis-smiling.svg",
+   "viewBox": "0 0 600 500"
+  },
+  {
    "character": "the storyteller",
    "kind": "parrot",
    "pose": "pointing",
@@ -339,6 +472,104 @@
    "pose": "winking",
    "file": "characters/parrot-winking.svg",
    "viewBox": "-20 -44 640 560"
+  },
+  {
+   "character": "Rainis",
+   "kind": "cat",
+   "pose": "blushing",
+   "file": "characters/rainis-blushing.svg",
+   "viewBox": "0 0 560 500"
+  },
+  {
+   "character": "Rainis",
+   "kind": "cat",
+   "pose": "explaining",
+   "file": "characters/rainis-explaining.svg",
+   "viewBox": "0 0 560 500"
+  },
+  {
+   "character": "Rainis",
+   "kind": "cat",
+   "pose": "jumping",
+   "file": "characters/rainis-jumping.svg",
+   "viewBox": "0 0 560 500"
+  },
+  {
+   "character": "Rainis",
+   "kind": "cat",
+   "pose": "laughing",
+   "file": "characters/rainis-laughing.svg",
+   "viewBox": "0 0 560 500"
+  },
+  {
+   "character": "Rainis",
+   "kind": "cat",
+   "pose": "riding",
+   "file": "characters/rainis-riding.svg",
+   "viewBox": "0 0 560 500"
+  },
+  {
+   "character": "Rainis",
+   "kind": "cat",
+   "pose": "running",
+   "file": "characters/rainis-running.svg",
+   "viewBox": "0 0 560 500"
+  },
+  {
+   "character": "Rainis",
+   "kind": "cat",
+   "pose": "smiling",
+   "file": "characters/rainis-smiling.svg",
+   "viewBox": "0 0 560 500"
+  },
+  {
+   "character": "Rainis",
+   "kind": "cat",
+   "pose": "sniffing",
+   "file": "characters/rainis-sniffing.svg",
+   "viewBox": "0 0 560 500"
+  },
+  {
+   "character": "the rooster",
+   "kind": "rooster",
+   "pose": "laughing",
+   "file": "characters/rooster-laughing.svg",
+   "viewBox": "0 0 640 410"
+  },
+  {
+   "character": "the rooster",
+   "kind": "rooster",
+   "pose": "riding",
+   "file": "characters/rooster-riding.svg",
+   "viewBox": "0 0 640 410"
+  },
+  {
+   "character": "the rooster",
+   "kind": "rooster",
+   "pose": "running",
+   "file": "characters/rooster-running.svg",
+   "viewBox": "0 0 640 410"
+  },
+  {
+   "character": "the rooster",
+   "kind": "rooster",
+   "pose": "scared",
+   "file": "characters/rooster-scared.svg",
+   "viewBox": "0 0 640 410"
+  },
+  {
+   "character": "the rooster",
+   "kind": "rooster",
+   "pose": "showing wing",
+   "file": "characters/rooster-showing-wing.svg",
+   "viewBox": "0 0 640 410"
+  },
+  {
+   "character": "the rooster",
+   "kind": "rooster",
+   "pose": "standing",
+   "file": "characters/rooster-standing.svg",
+   "viewBox": "0 0 640 410"
   },
   {
    "character": "Skuba",
@@ -448,6 +679,21 @@
    "viewBox": "0 0 420 160"
   },
   {
+   "name": "cabbage leaf",
+   "file": "objects/cabbage-leaf.svg",
+   "viewBox": "0 0 190 150"
+  },
+  {
+   "name": "cabbage with torn leaf",
+   "file": "objects/cabbage-with-torn-leaf.svg",
+   "viewBox": "0 0 260 160"
+  },
+  {
+   "name": "cabbage",
+   "file": "objects/cabbage.svg",
+   "viewBox": "0 0 260 160"
+  },
+  {
    "name": "chair",
    "file": "objects/chair.svg",
    "viewBox": "0 0 280 450"
@@ -456,6 +702,11 @@
    "name": "cooks hat",
    "file": "objects/cooks-hat.svg",
    "viewBox": "0 0 350 240"
+  },
+  {
+   "name": "fence",
+   "file": "objects/fence.svg",
+   "viewBox": "0 0 420 130"
   },
   {
    "name": "fish on plate",
@@ -468,9 +719,19 @@
    "viewBox": "0 0 300 160"
   },
   {
+   "name": "five bowls",
+   "file": "objects/five-bowls.svg",
+   "viewBox": "0 0 640 76"
+  },
+  {
    "name": "flame",
    "file": "objects/flame.svg",
    "viewBox": "0 0 160 70"
+  },
+  {
+   "name": "gate",
+   "file": "objects/gate.svg",
+   "viewBox": "0 0 460 290"
   },
   {
    "name": "kitchen shelf",
@@ -518,6 +779,31 @@
    "viewBox": "0 0 430 270"
   },
   {
+   "name": "rain drop",
+   "file": "objects/rain-drop.svg",
+   "viewBox": "0 0 40 64"
+  },
+  {
+   "name": "rain drops",
+   "file": "objects/rain-drops.svg",
+   "viewBox": "0 0 200 140"
+  },
+  {
+   "name": "raspberries",
+   "file": "objects/raspberries.svg",
+   "viewBox": "0 0 110 100"
+  },
+  {
+   "name": "raspberry bush",
+   "file": "objects/raspberry-bush.svg",
+   "viewBox": "0 0 400 250"
+  },
+  {
+   "name": "raspberry",
+   "file": "objects/raspberry.svg",
+   "viewBox": "0 0 44 54"
+  },
+  {
    "name": "salt sack",
    "file": "objects/salt-sack.svg",
    "viewBox": "0 0 380 480"
@@ -541,6 +827,16 @@
    "name": "shoe",
    "file": "objects/shoe.svg",
    "viewBox": "0 0 200 100"
+  },
+  {
+   "name": "small cloud",
+   "file": "objects/small-cloud.svg",
+   "viewBox": "0 0 210 90"
+  },
+  {
+   "name": "soup pot",
+   "file": "objects/soup-pot.svg",
+   "viewBox": "0 0 300 190"
   },
   {
    "name": "spoon",
@@ -601,6 +897,11 @@
    "name": "window",
    "file": "objects/window.svg",
    "viewBox": "0 0 362 370"
+  },
+  {
+   "name": "wooden bowl",
+   "file": "objects/wooden-bowl.svg",
+   "viewBox": "0 0 130 76"
   }
  ],
  "backgrounds": [
@@ -610,9 +911,54 @@
    "viewBox": "0 0 1200 800"
   },
   {
+   "name": "farm clear sky",
+   "file": "backgrounds/farm-clear-sky.svg",
+   "viewBox": "0 0 1200 800"
+  },
+  {
+   "name": "farm evening",
+   "file": "backgrounds/farm-evening.svg",
+   "viewBox": "0 0 1200 800"
+  },
+  {
+   "name": "farm rain",
+   "file": "backgrounds/farm-rain.svg",
+   "viewBox": "0 0 1200 800"
+  },
+  {
+   "name": "farm",
+   "file": "backgrounds/farm.svg",
+   "viewBox": "0 0 1200 800"
+  },
+  {
+   "name": "field",
+   "file": "backgrounds/field.svg",
+   "viewBox": "0 0 1200 800"
+  },
+  {
    "name": "floor",
    "file": "backgrounds/floor.svg",
    "viewBox": "0 0 1200 220"
+  },
+  {
+   "name": "forest",
+   "file": "backgrounds/forest.svg",
+   "viewBox": "0 0 1200 800"
+  },
+  {
+   "name": "garden evening",
+   "file": "backgrounds/garden-evening.svg",
+   "viewBox": "0 0 1200 800"
+  },
+  {
+   "name": "garden",
+   "file": "backgrounds/garden.svg",
+   "viewBox": "0 0 1200 800"
+  },
+  {
+   "name": "gate and field",
+   "file": "backgrounds/gate-and-field.svg",
+   "viewBox": "0 0 1200 800"
   },
   {
    "name": "kitchen",
