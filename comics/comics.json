@@ -64,6 +64,27 @@
    "viewBox": "0 0 1100 1060"
   },
   {
+   "character": "Ant",
+   "kind": "ant",
+   "pose": "smiling",
+   "file": "characters/ant-smiling.svg",
+   "viewBox": "0 0 440 450"
+  },
+  {
+   "character": "Ant",
+   "kind": "ant",
+   "pose": "talking",
+   "file": "characters/ant-talking.svg",
+   "viewBox": "0 0 440 450"
+  },
+  {
+   "character": "Ant",
+   "kind": "ant",
+   "pose": "worried",
+   "file": "characters/ant-worried.svg",
+   "viewBox": "0 0 440 450"
+  },
+  {
    "character": "Ben",
    "kind": "baby",
    "pose": "asleep with watch",
@@ -255,6 +276,27 @@
    "file": "characters/boy-worried.svg",
    "viewBox": "0 0 830 1180",
    "ready": false
+  },
+  {
+   "character": "Butterfly",
+   "kind": "butterfly",
+   "pose": "smiling",
+   "file": "characters/butterfly-smiling.svg",
+   "viewBox": "0 0 540 450"
+  },
+  {
+   "character": "Butterfly",
+   "kind": "butterfly",
+   "pose": "talking",
+   "file": "characters/butterfly-talking.svg",
+   "viewBox": "0 0 540 450"
+  },
+  {
+   "character": "Butterfly",
+   "kind": "butterfly",
+   "pose": "worried",
+   "file": "characters/butterfly-worried.svg",
+   "viewBox": "0 0 540 450"
   },
   {
    "character": "Max",
@@ -534,6 +576,20 @@
    "kind": "grandfather",
    "pose": "asleep",
    "file": "characters/grandpa-asleep.svg",
+   "viewBox": "0 0 1100 1060"
+  },
+  {
+   "character": "Grandpa",
+   "kind": "grandfather",
+   "pose": "glasses standing",
+   "file": "characters/grandpa-glasses-standing.svg",
+   "viewBox": "0 0 1100 1060"
+  },
+  {
+   "character": "Grandpa",
+   "kind": "grandfather",
+   "pose": "glasses telling",
+   "file": "characters/grandpa-glasses-telling.svg",
    "viewBox": "0 0 1100 1060"
   },
   {
@@ -873,6 +929,20 @@
    "viewBox": "-20 -44 640 560"
   },
   {
+   "character": "Rabbit",
+   "kind": "rabbit",
+   "pose": "eating",
+   "file": "characters/rabbit-eating.svg",
+   "viewBox": "0 0 420 570"
+  },
+  {
+   "character": "Rabbit",
+   "kind": "rabbit",
+   "pose": "looking",
+   "file": "characters/rabbit-looking.svg",
+   "viewBox": "0 0 420 570"
+  },
+  {
    "character": "Rainis",
    "kind": "cat",
    "pose": "blushing",
@@ -1032,6 +1102,41 @@
    "pose": "understands",
    "file": "characters/skuba-understands.svg",
    "viewBox": "0 0 800 1040"
+  },
+  {
+   "character": "Mia",
+   "kind": "snail",
+   "pose": "asleep",
+   "file": "characters/snail-asleep.svg",
+   "viewBox": "0 0 620 440"
+  },
+  {
+   "character": "Mia",
+   "kind": "snail",
+   "pose": "laughing",
+   "file": "characters/snail-laughing.svg",
+   "viewBox": "0 0 620 440"
+  },
+  {
+   "character": "Mia",
+   "kind": "snail",
+   "pose": "sad",
+   "file": "characters/snail-sad.svg",
+   "viewBox": "0 0 620 440"
+  },
+  {
+   "character": "Mia",
+   "kind": "snail",
+   "pose": "smiling",
+   "file": "characters/snail-smiling.svg",
+   "viewBox": "0 0 620 440"
+  },
+  {
+   "character": "Mia",
+   "kind": "snail",
+   "pose": "talking",
+   "file": "characters/snail-talking.svg",
+   "viewBox": "0 0 620 440"
   },
   {
    "character": "Mrs Zofia",
@@ -1203,6 +1308,11 @@
    "name": "coin",
    "file": "objects/coin.svg",
    "viewBox": "0 0 110 100"
+  },
+  {
+   "name": "comb",
+   "file": "objects/comb.svg",
+   "viewBox": "0 0 200 70"
   },
   {
    "name": "cooks hat",
@@ -1390,6 +1500,11 @@
    "viewBox": "0 0 640 210"
   },
   {
+   "name": "mushroom",
+   "file": "objects/mushroom.svg",
+   "viewBox": "0 0 620 540"
+  },
+  {
    "name": "night lamp",
    "file": "objects/night-lamp.svg",
    "viewBox": "0 0 340 430"
@@ -1555,6 +1670,11 @@
    "viewBox": "0 0 210 90"
   },
   {
+   "name": "sock",
+   "file": "objects/sock.svg",
+   "viewBox": "0 0 190 210"
+  },
+  {
    "name": "sofa",
    "file": "objects/sofa.svg",
    "viewBox": "0 0 1160 430"
@@ -1677,6 +1797,11 @@
    "viewBox": "0 0 1200 800"
   },
   {
+   "name": "bedroom night",
+   "file": "backgrounds/bedroom-night.svg",
+   "viewBox": "0 0 1200 800"
+  },
+  {
    "name": "cave kitchen",
    "file": "backgrounds/cave-kitchen.svg",
    "viewBox": "0 0 1200 800"
@@ -1754,6 +1879,16 @@
   {
    "name": "market evening",
    "file": "backgrounds/market-evening.svg",
+   "viewBox": "0 0 1200 800"
+  },
+  {
+   "name": "meadow rain",
+   "file": "backgrounds/meadow-rain.svg",
+   "viewBox": "0 0 1200 800"
+  },
+  {
+   "name": "meadow",
+   "file": "backgrounds/meadow.svg",
    "viewBox": "0 0 1200 800"
   },
   {
